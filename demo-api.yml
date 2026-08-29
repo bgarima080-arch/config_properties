@@ -1,1 +1,14 @@
+server:
+  port: 8082
 
+ spring:
+   cloud:
+     admin:
+       client:
+         url: http://localhost:8081
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
