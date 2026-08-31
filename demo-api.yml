@@ -12,5 +12,4 @@ management:
     web:
       exposure:
         include: "*"
-
-  message: "This is to check through GitHub"
+message: "This is to check through GitHub"
