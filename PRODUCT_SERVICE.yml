@@ -4,10 +4,12 @@ spring:
     username: root
     password: lion
     driver-class-name: com.mysql.cj.jdbc.Driver
+
   jpa:
     hibernate:
       ddl-auto: update
     show-sql: true
+
   boot:
     admin:
       client:
