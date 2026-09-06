@@ -14,3 +14,7 @@ spring:
     admin:
       client:
         url: http://localhost:1111
+
+eureka:
+  instance:
+    appname: PRODUCT-SERVICE
